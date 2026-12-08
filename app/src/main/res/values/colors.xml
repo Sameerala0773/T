@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#060B16</color>
+    <color name="bg_card">#0F172A</color>
+    <color name="bg_card_alt">#17223B</color>
+    <color name="border_subtle">#243352</color>
+    <color name="accent_cyan">#0EA5E9</color>
+    <color name="accent_emerald">#10B981</color>
+    <color name="accent_gold">#F59E0B</color>
+    <color name="accent_rose">#F43F5E</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+</resources>
